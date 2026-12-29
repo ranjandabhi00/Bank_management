@@ -1,0 +1,26 @@
+===== CUSTOMER REPORT =====
+
+Account No : 27099
+Name : Kunal
+Balance : ₹200000.0
+------------------------------
+Account No : 31087
+Name : Khushi
+Balance : ₹10000.0
+------------------------------
+Account No : 76641
+Name : virja
+Balance : ₹1992000.0
+------------------------------
+Account No : 82308
+Name : Kunal
+Balance : ₹2006.0
+------------------------------
+Account No : 91281
+Name : virja
+Balance : ₹201980.0
+------------------------------
+Account No : 93286
+Name : Om
+Balance : ₹2000.0
+------------------------------
